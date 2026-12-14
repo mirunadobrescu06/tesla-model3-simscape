@@ -43,6 +43,6 @@ To run: open any `.slx`, hit **Run**, and open the scopes. Charging models run f
 The part I enjoyed most was checking whether the simulation actually made sense.
 
 **Precharge**
-- Capacitor charges along an RC curve (τ = 100 Ω × 1 mF = 0.1 s), full after ~0.5 s
-- Peak precharge current: 341 V / 100 Ω ≈ **3.4 A** (sim: 3.4 A ✓)
+- Capacitor charges along an RC curve (τ = 100 Ω × 1 mF = 0.1 s), full after 0.5 s
+- Peak precharge current: 341 V / 100 Ω ≈ **3.4 A** (sim: 3.4 A )
 - Closing the main contactor *without* precharge: 341 V / 0.05 Ω ≈ **6800 A** spike. This is why every EV has a precharge circuit.
