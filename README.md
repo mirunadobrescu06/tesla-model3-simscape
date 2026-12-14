@@ -31,7 +31,7 @@ Drive side
 | `tesla_v1.slx` | Battery charged by a constant current |
 | `tesla_v2.slx` | CC-CV charging logic |
 | `tesla_v3.slx` | Contactors, precharge circuit, DC-link capacitor |
-| `tesla_v4.slx` | DC-DC converter and 12 V side |
+| `tesla_v4.slx` | DC-DC converter and 16 V low-voltage side |
 | `tesla_drive_v1.slx` | Motor, gearbox, tyre, vehicle body (fixed torque) |
 | `tesla_drive_v2.slx` | Speed-following driver + regen braking |
 | `tesla_drive_v3.slx` | Friction brakes + brake blending |
@@ -43,6 +43,6 @@ To run: open any `.slx`, hit Run, and open the scopes. Charging models run for 3
 The part I enjoyed most was checking whether the simulation actually made sense.
 
 Precharge
-- Capacitor charges along an RC curve (τ = 100 Ω × 1 mF = 0.1 s), full after 0.5 s
-- Peak precharge current: 341 V / 100 Ω ≈ 3.4 A (sim: 3.4 A )
+- Capacitor charges along an RC curve (τ = 100 Ω × 1 mF = 0.1 s), full after ~0.5 s
+- Peak precharge current: 341 V / 100 Ω ≈ 3.4 A (sim: 3.4 A ✓)
 - Closing the main contactor without precharge: 341 V / 0.05 Ω ≈ 6800 A spike. This is why every EV has a precharge circuit.
